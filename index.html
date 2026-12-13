@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Modelo de página inicial internacional: destaque, sobre e contato.">
+  <title>Global — Página Inicial</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="container topo__conteudo">
+      <a href="#inicio" class="logo">Global<span>.</span></a>
+
+      <nav class="menu" id="menu" aria-label="Principal">
+        <a href="#inicio" data-i18n="nav.inicio">Início</a>
+        <a href="#sobre" data-i18n="nav.sobre">Sobre</a>
+        <a href="#contato" data-i18n="nav.contato">Contato</a>
+      </nav>
+
+      <div class="topo__acoes">
+        <label class="visually-hidden" for="idioma" data-i18n="lang.label">Idioma</label>
+        <select id="idioma" class="idioma">
+          <option value="pt">🇧🇷 PT</option>
+          <option value="en">🇺🇸 EN</option>
+          <option value="es">🇪🇸 ES</option>
+        </select>
+        <button class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- FOTO DE DESTAQUE -->
+    <section class="hero" id="inicio">
+      <img class="hero__foto" src="images/destaque.svg" alt="" fetchpriority="high">
+      <div class="hero__sobreposicao"></div>
+      <div class="container hero__conteudo">
+        <p class="hero__etiqueta" data-i18n="hero.etiqueta">Presença internacional</p>
+        <h1 data-i18n="hero.titulo">Conectando pessoas, ideias e culturas</h1>
+        <p class="hero__texto" data-i18n="hero.texto">Uma página simples, elegante e pronta para qualquer idioma.</p>
+        <a href="#contato" class="btn" data-i18n="hero.cta">Fale conosco</a>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="secao" id="sobre">
+      <div class="container sobre">
+        <div>
+          <h2 data-i18n="sobre.titulo">Sobre</h2>
+          <p data-i18n="sobre.p1">Somos uma equipe que acredita em fronteiras abertas. Trabalhamos com clientes e parceiros em diferentes países, sempre com comunicação clara e entrega de qualidade.</p>
+          <p data-i18n="sobre.p2">Troque este texto pela sua história, sua missão e o que torna o seu trabalho único.</p>
+        </div>
+        <ul class="numeros">
+          <li><strong>25+</strong><span data-i18n="sobre.n1">países atendidos</span></li>
+          <li><strong>10</strong><span data-i18n="sobre.n2">anos de experiência</span></li>
+          <li><strong>3</strong><span data-i18n="sobre.n3">idiomas</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="secao secao--escura" id="contato">
+      <div class="container contato">
+        <div>
+          <h2 data-i18n="contato.titulo">Contato</h2>
+          <p data-i18n="contato.texto">Envie uma mensagem e responderemos em até 48 horas.</p>
+          <ul class="contato__lista">
+            <li><a href="mailto:contato@exemplo.com">contato@exemplo.com</a></li>
+            <li><a href="tel:+5561999999999">+55 61 99999-9999</a></li>
+          </ul>
+        </div>
+
+        <form class="form" id="form-contato" novalidate>
+          <div class="campo">
+            <label for="nome" data-i18n="form.nome">Nome</label>
+            <input type="text" id="nome" name="nome" autocomplete="name" required>
+            <small class="erro" aria-live="polite"></small>
+          </div>
+          <div class="campo">
+            <label for="email" data-i18n="form.email">E-mail</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+            <small class="erro" aria-live="polite"></small>
+          </div>
+          <div class="campo">
+            <label for="mensagem" data-i18n="form.mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+            <small class="erro" aria-live="polite"></small>
+          </div>
+          <button type="submit" class="btn" data-i18n="form.enviar">Enviar mensagem</button>
+          <p class="form__status" id="status" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <small>© <span id="ano"></span> Global. <span data-i18n="rodape.direitos">Todos os direitos reservados.</span></small>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
