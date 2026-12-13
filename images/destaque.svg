@@ -1,13 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
   <defs>
     <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0f2a4a"/>
-      <stop offset="0.6" stop-color="#2f6f9f"/>
-      <stop offset="1" stop-color="#f2b872"/>
+      <stop offset="0" stop-color="#051a3b"/>
+      <stop offset="0.45" stop-color="#0b5ed7"/>
+      <stop offset="0.8" stop-color="#ff7a1a"/>
+      <stop offset="1" stop-color="#ffb066"/>
     </linearGradient>
   </defs>
   <rect width="1600" height="900" fill="url(#ceu)"/>
-  <circle cx="1180" cy="560" r="110" fill="#ffe3b0" opacity=".9"/>
-  <path d="M0 640 L220 470 L400 600 L640 380 L880 600 L1100 450 L1320 610 L1600 430 L1600 900 L0 900Z" fill="#17375a" opacity=".85"/>
-  <path d="M0 740 L260 590 L480 710 L760 540 L1020 720 L1300 600 L1600 740 L1600 900 L0 900Z" fill="#0c2036"/>
+  <circle cx="1180" cy="560" r="115" fill="#ffd9a8" opacity=".95"/>
+  <path d="M0 640 L220 470 L400 600 L640 380 L880 600 L1100 450 L1320 610 L1600 430 L1600 900 L0 900Z" fill="#0a3a85" opacity=".9"/>
+  <path d="M0 740 L260 590 L480 710 L760 540 L1020 720 L1300 600 L1600 740 L1600 900 L0 900Z" fill="#061f47"/>
 </svg>
